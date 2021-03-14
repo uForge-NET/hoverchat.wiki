@@ -1,0 +1,1 @@
+Chat plugin for Minecraft. But it only has hovered text system right now. We will update this plugin.
